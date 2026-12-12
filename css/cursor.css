@@ -1,0 +1,6 @@
+.has-cursor,.has-cursor a,.has-cursor button{cursor:none}.has-cursor .compare,.has-cursor .compare input{cursor:none}
+.cursor{position:fixed;top:0;left:0;z-index:100;pointer-events:none;opacity:0;transition:opacity .2s ease}
+.cursor.on{opacity:1}
+.cursor span{position:absolute;display:grid;place-items:center;width:14px;height:14px;margin:-7px;border-radius:50%;background:var(--accent);color:var(--on-accent);font-size:.8rem;font-weight:700;white-space:nowrap;transition:width .25s var(--ease),height .25s var(--ease),margin .25s var(--ease),background-color .2s ease}
+.cursor.hover span{width:44px;height:44px;margin:-22px;background:transparent;border:2px solid var(--accent)}
+.cursor.label span{width:76px;height:76px;margin:-38px}

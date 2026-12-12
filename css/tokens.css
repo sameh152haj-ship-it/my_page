@@ -1,0 +1,4 @@
+:root{--bg:#E8ECF2;--fg:#0C1226;--mute:#444C69;--accent:#2437E8;--on-accent:#fff;--line:rgba(12,18,38,.18);--surface:#F5F7FA;
+--ease:cubic-bezier(.23,1,.32,1);--font:"Poppins","Cairo",system-ui,sans-serif;color-scheme:light}
+:root[data-theme=dark]{--bg:#0B1020;--fg:#E8ECF2;--mute:#A3ABC6;--accent:#8E9BFF;--on-accent:#0B1020;--line:rgba(232,236,242,.2);--surface:#141B33;color-scheme:dark}
+:root{--s1:.5rem;--s2:1rem;--s3:1.5rem;--s4:2.5rem;--s5:4rem;--s6:7rem}
